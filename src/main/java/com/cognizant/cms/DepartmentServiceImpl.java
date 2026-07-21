@@ -1,4 +1,4 @@
-package com.cognizant.cms.service.impl;
+package com.cognizant.cms;
 
 import com.cognizant.cms.dto.DepartmentDTO;
 import com.cognizant.cms.entity.College;
@@ -8,7 +8,7 @@ import com.cognizant.cms.exception.ResourceNotFoundException;
 import com.cognizant.cms.repository.CollegeRepository;
 import com.cognizant.cms.repository.DepartmentRepository;
 import com.cognizant.cms.repository.FacultyRepository;
-import com.cognizant.cms.service.DepartmentService;
+import com.cognizant.cms.service.test.DepartmentService;
 import com.cognizant.cms.util.AppProperties;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

@@ -1,10 +1,10 @@
-package com.cognizant.cms.service.impl;
+package com.cognizant.cms;
 
 import com.cognizant.cms.dto.CollegeDTO;
 import com.cognizant.cms.entity.College;
 import com.cognizant.cms.exception.ResourceNotFoundException;
 import com.cognizant.cms.repository.CollegeRepository;
-import com.cognizant.cms.service.CollegeService;
+import com.cognizant.cms.service.test.CollegeService;
 import com.cognizant.cms.util.AppProperties;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

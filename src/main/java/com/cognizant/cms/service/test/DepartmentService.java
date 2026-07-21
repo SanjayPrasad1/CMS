@@ -1,4 +1,4 @@
-package com.cognizant.cms.service;
+package com.cognizant.cms.service.test;
 
 import com.cognizant.cms.dto.DepartmentDTO;
 

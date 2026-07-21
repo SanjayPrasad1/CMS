@@ -1,7 +1,7 @@
 package com.cognizant.cms.controller;
 
 import com.cognizant.cms.dto.CollegeDTO;
-import com.cognizant.cms.service.CollegeService;
+import com.cognizant.cms.service.test.CollegeService;
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
 import io.swagger.annotations.ApiParam;
